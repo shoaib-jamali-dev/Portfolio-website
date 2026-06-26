@@ -10,7 +10,7 @@ const Hero = () => {
         </div>
 
         <div className='border-4 border-white rounded-3xl shadow-xl overflow-hidden'>
-            <img src="../public\photo_2026-06-22_21-05-22-removebg-preview.png" alt="" className=''/>
+            <img src="\photo_2026-06-22_21-05-22-removebg-preview.png" alt="" className=''/>
         </div>
       </section>
     </div>
