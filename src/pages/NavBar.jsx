@@ -13,7 +13,7 @@ const NavBar = () => {
           <li className="hover:border-b-2 pb-1 duration-200">Contact</li>
         </ul>
 
-        <Button name="Lets Talk"/>
+        <Button name="Lets Talk" url="https://www.linkedin.com/in/shoaib-jamali-3698253a6"/>
       </section>
     </div>
   );

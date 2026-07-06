@@ -18,10 +18,9 @@ const Footer = () => {
         <div>
             <h1 className='inline font-bold text-lg border-b-2 border-white '>My Socials</h1>
             <ul className='flex flex-col gap-1 pt-3 text-center cursor-pointer'>
-                <li className='hover:border-b-2 pb-1 duration-200'>Facebook</li>
-                <li  className='hover:border-b-2 pb-1 duration-200'>X - Twitter</li>
-                <li  className='hover:border-b-2 pb-1 duration-200'>Instagram</li>
-                <li  className='hover:border-b-2 pb-1 duration-200'>Linkeldn</li>
+                <li className='hover:border-b-2 pb-1 duration-200'><a href="https://github.com/shoaib-jamali-dev">Github</a></li>
+                <li  className='hover:border-b-2 pb-1 duration-200'><a href="https://www.linkedin.com/in/shoaib-jamali-3698253a6">Linkedln</a></li>
+             
             </ul>
         </div>
 
